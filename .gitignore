@@ -1,0 +1,11 @@
+# Ignore datasets
+data/
+*.csv
+
+# Ignore IDE files
+.idea/
+.idea/workspace.xml
+
+# Ignore python cache
+__pycache__/
+*/__pycache__/
